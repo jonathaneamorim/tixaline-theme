@@ -1,0 +1,62 @@
+<!-- wp:template-part {"slug":"header","tagName":"div","className":"tx-header-wrap"} /-->
+
+<!-- wp:group {"tagName":"main","anchor":"main-content","className":"tx-main tx-main--blog","layout":{"type":"constrained"}} -->
+<main id="main-content" class="wp-block-group tx-main tx-main--blog">
+	<!-- wp:group {"className":"tx-blog-hero tx-hero-anim","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group tx-blog-hero tx-hero-anim">
+		<!-- wp:paragraph {"className":"tx-kicker"} -->
+		<p class="tx-kicker"><span class="tx-kicker__num">Blog</span> <span class="tx-kicker__line" aria-hidden="true"></span> Covil da Tixa</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:heading {"level":1,"className":"tx-blog-hero__title"} -->
+		<h1 class="wp-block-heading tx-blog-hero__title">Publicações &amp; <span class="tx-hero__highlight">Guias.</span></h1>
+		<!-- /wp:heading -->
+
+		<!-- wp:paragraph {"className":"tx-blog-hero__lead"} -->
+		<p class="tx-blog-hero__lead">Tutoriais para o chat, jogos interativos das lives, eventos especiais e novidades da comunidade Tixaline.</p>
+		<!-- /wp:paragraph -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:query {"queryId":20,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false},"className":"tx-blog-archive"} -->
+	<div class="wp-block-query tx-blog-archive">
+		<!-- wp:post-template {"className":"tx-blog-feed tx-blog-feed--page"} -->
+			<!-- wp:group {"tagName":"article","className":"tx-post-card tx-reveal","layout":{"type":"default"}} -->
+			<article class="wp-block-group tx-post-card tx-reveal">
+				<!-- wp:post-featured-image {"isLink":true,"sizeSlug":"large","className":"tx-post-card__media"} /-->
+
+				<!-- wp:group {"className":"tx-post-card__body","layout":{"type":"default"}} -->
+				<div class="wp-block-group tx-post-card__body">
+					<!-- wp:group {"className":"tx-post-card__meta","layout":{"type":"flex","flexWrap":"wrap"}} -->
+					<div class="wp-block-group tx-post-card__meta">
+						<!-- wp:post-date {"className":"tx-post-card__date"} /-->
+						<!-- wp:post-terms {"term":"category","className":"tx-post-card__cats"} /-->
+					</div>
+					<!-- /wp:group -->
+
+					<!-- wp:post-title {"level":2,"isLink":true,"className":"tx-post-card__title"} /-->
+
+					<!-- wp:post-excerpt {"moreText":"Ler publicação","excerptLength":28,"className":"tx-post-card__excerpt"} /-->
+				</div>
+				<!-- /wp:group -->
+			</article>
+			<!-- /wp:group -->
+		<!-- /wp:post-template -->
+
+		<!-- wp:query-pagination {"className":"tx-pagination","layout":{"type":"flex","justifyContent":"space-between"}} -->
+			<!-- wp:query-pagination-previous {"label":"← Anteriores"} /-->
+			<!-- wp:query-pagination-numbers /-->
+			<!-- wp:query-pagination-next {"label":"Próximas →"} /-->
+		<!-- /wp:query-pagination -->
+
+		<!-- wp:query-no-results -->
+			<!-- wp:paragraph {"className":"tx-blog-empty"} -->
+			<p class="tx-blog-empty">Nenhuma publicação encontrada ainda.</p>
+			<!-- /wp:paragraph -->
+		<!-- /wp:query-no-results -->
+	</div>
+	<!-- /wp:query -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div","className":"tx-footer-wrap"} /-->

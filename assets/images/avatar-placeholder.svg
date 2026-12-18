@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Avatar placeholder Tixaline">
+  <defs>
+    <radialGradient id="txAvBg" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#fdd7e6"/>
+      <stop offset="58%" stop-color="#ffbcd9"/>
+      <stop offset="100%" stop-color="#fe8cad"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#txAvBg)"/>
+  <circle cx="120" cy="120" r="102" fill="none" stroke="#a03058" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M72 78h96v22h-36v74h-24v-74H72V78Z" fill="#3e0b2c"/>
+  <rect x="136" y="152" width="22" height="22" fill="#ea4553"/>
+</svg>

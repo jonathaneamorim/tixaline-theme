@@ -1,0 +1,17 @@
+/*
+Theme Name: Tixaline
+Theme URI: https://tixaline.com
+Author: Jonathan Amorim
+Author URI: https://tixaline.com
+Description: Block theme (FSE) editorial e gamer para a streamer e influenciadora digital Tixaline, com homepage personalizada, página /redes gerenciável via CPT, checagem de live e background animado leve.
+Version: 2.0.0
+Requires at least: 6.5
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: tixaline
+Tags: full-site-editing, block-patterns, dark, custom-logo, custom-menu, accessibility-ready, one-column, two-columns
+*/
+
+/* Os estilos do tema são carregados em assets/css/main.css e assets/css/editor.css */

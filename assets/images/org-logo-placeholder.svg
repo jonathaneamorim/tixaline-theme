@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="Placeholder do logo da organização de e-sports">
+  <defs>
+    <linearGradient id="txOrgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdd7e6"/>
+      <stop offset="100%" stop-color="#ffbcd9"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="260" height="260" rx="18" fill="url(#txOrgBg)" stroke="#a03058" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <!-- Escudo minimalista de e-sports -->
+  <path d="M140 52 204 78v56c0 46-28 78-64 94-36-16-64-48-64-94V78l64-26Z" fill="#3e0b2c" stroke="#a03058" stroke-width="2.5"/>
+  <path d="M140 72 184 90v42c0 33-19 57-44 70-25-13-44-37-44-70V90l44-18Z" fill="none" stroke="#fe8cad" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M118 118h44l-14 26h16l-36 42 10-30h-16l-4-38Z" fill="#ea4553"/>
+  <text x="140" y="248" text-anchor="middle" fill="#a03058" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.8">LOGO DA ORG</text>
+</svg>

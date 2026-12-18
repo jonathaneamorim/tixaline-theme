@@ -1,0 +1,18 @@
+/* Ajustes visuais exclusivos para o Editor do Site / Gutenberg */
+
+.editor-styles-wrapper {
+	background-color: #fdd7e6;
+	color: #040500;
+}
+
+.editor-styles-wrapper .tx-header-wrap {
+	position: relative;
+	top: auto;
+}
+
+.editor-styles-wrapper .tx-reveal,
+.editor-styles-wrapper .tx-hero-anim,
+.editor-styles-wrapper .tx-stagger-item {
+	opacity: 1 !important;
+	transform: none !important;
+}
